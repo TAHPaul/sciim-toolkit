@@ -6,7 +6,7 @@ SciIm Toolkit is a desktop application for planning and processing scientific im
 - Imaging Planner
 - MA-XRF Corrections
 - MA-XRF Edit (false colour and overlays)
-- Registration
+- Registration (frozen: multimodal registration is developed in the separate Heritage Registration tool, which is built to plug in here later; the tab stays as it is)
 
 ## Current Status
 This repository now includes the first runnable application shell and the first functional Imaging Planner MVP.
