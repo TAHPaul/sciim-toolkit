@@ -7,6 +7,7 @@ name = "sciim-toolkit"
 version = "0.1.0"
 description = "SciIm Toolkit desktop app for scientific imaging planning and MA-XRF workflows"
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11"
 authors = [{ name = "Paul van Laar" }]
 dependencies = [

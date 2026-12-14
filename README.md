@@ -52,3 +52,7 @@ SciIm Toolkit stores per-user settings and temporary autosave drafts outside the
    - Unsaved autosave draft: `%LOCALAPPDATA%/sciim-toolkit/autosave/untitled_autosave.sciim.json` (fallback: `%APPDATA%/sciim-toolkit/autosave/untitled_autosave.sciim.json`)
 
 These files are machine-local and user-local, so they are not tracked by git and are not shared by pulling the repository.
+
+## Licence
+
+MIT. See `LICENSE`.
